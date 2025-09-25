@@ -7,7 +7,7 @@
  Version: 1.0
  License: GNU General Public License v2 or later
  License URI: http://www.gnu.org/licenses/gpl-2.0.html
-==============================
+==============================  
 TABLE CONTENT
  Import Google Fonts
  Include Third Party CSS Library
@@ -278,9 +278,11 @@ input[type=number]:focus,
   transition: all 0.25s cubic-bezier(0.02, 0.01, 0.47, 1);
 }
 
-.text-brand {
-  color: #088178 !important;
+.text-brand{
+color:#1e3669;
 }
+
+
 
 .text-primary {
   color: #3f81eb !important;
@@ -928,7 +930,7 @@ button.submit:hover, button[type='submit']:hover {
   border-radius: 4px;
   color: #fff;
   border: 1px solid #046963;
-  background-color: #088178;
+  background-color:#1e3669;
   cursor: pointer;
   -webkit-transition: all 300ms linear 0s;
   transition: all 300ms linear 0s;
@@ -1351,7 +1353,7 @@ label {
 }
 
 .divider-text-center span {
-  background-color: #fff;
+  background-color: #181818;
   padding: 0 15px;
   position: relative;
   text-transform: uppercase;
@@ -5157,8 +5159,8 @@ h6.post-title {
 /*Header default*/
 .header-top-ptb-1 {
   padding: 10px 0;
-  border-bottom: 1px solid #e2e9e1;
-  background-color: #f2f3f8;
+  border-bottom: 1px solid #1e211e;
+  background-color: rgb(119, 139, 240);
   font-size: 14px;
   background-image: url(../imgs/theme/topbar-bg.jpg);
   line-height: 1;
@@ -5227,7 +5229,7 @@ h6.post-title {
 }
 
 .header-info > ul > li a {
-  color: #1a1a1a;
+  color: #f7f5f5;
   font-weight: 500;
 }
 
@@ -5349,8 +5351,8 @@ h6.post-title {
 }
 
 .logo.logo-width-1 a img {
-  width: 120px;
-  min-width: 120px;
+  width: 150px;
+  height:60%;
 }
 
 .search-style-1 form {
@@ -5608,7 +5610,17 @@ h6.post-title {
 }
 
 .header-action-2 .header-action-icon-2 > a span.pro-count.blue {
-  background-color: #088178;
+  background: var(--e-global-color-primary);
+    background-image: initial;
+    background-position-x: initial;
+    background-position-y: initial;
+    background-size: initial;
+    background-repeat: initial;
+    background-attachment: initial;
+    background-origin: initial;
+    background-clip: initial;
+    background-color: rgb(26, 111, 168);
+}
 }
 
 .header-action-2 .header-action-icon-2:hover > a {
@@ -5675,7 +5687,7 @@ h6.post-title {
 }
 
 .cart-dropdown-wrap ul li .shopping-cart-title h4 a {
-  color: #088178;
+  color: #0a0a0a;
 }
 
 .cart-dropdown-wrap ul li .shopping-cart-title h4 a:hover {
@@ -6412,7 +6424,7 @@ h6.post-title {
 }
 
 .hotline p {
-  color: #088178;
+  color: black;
   font-size: 18px;
   font-weight: 700;
   display: -webkit-box;
@@ -6447,7 +6459,7 @@ h6.post-title {
 .header-style-1 .header-top-ptb-1 {
   padding: 13px 0;
   border-bottom: 3px solid #39b4ac;
-  background-color: #d8f4e2;
+  background-color: #1e3669;
   background-image: none;
 }
 
@@ -7564,19 +7576,22 @@ span.fi-rs-apps {
   display: inline-block;
   background-color: #ffffff;
   border-radius: 4px;
-  color: #242424;
+  color: white;
   padding: 4px 15px 5px;
   margin: 0 8px 10px 0;
   border: 1px solid #e2e9e1;
 }
 
 .newsletter {
-  background-color: #aeccc5;
+  background-color: #1e3669;
 }
 
 .newsletter .icon-email {
   max-width: 40px;
   margin-right: 15px;
+  background-color: white;
+  border: 5px solid #e2e9e1;
+ 
 }
 
 .newsletter .form-subcriber input {
@@ -9332,7 +9347,7 @@ span.fi-rs-apps {
     font-size: 16px;
   }
   .banner-big .btn {
-    background-color: #088178;
+    background-color: blue;
     color: #fff;
     border-radius: 3px;
     font-size: 13px;
